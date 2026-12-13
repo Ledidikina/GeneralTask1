@@ -34,7 +34,7 @@ with open(filename, "wb") as f:
 #################################################################################
 # 2. СОЗДАЕМ ПАПКУ НА ЯНДЕКС ДИСКЕ
 #################################################################################
-TOKEN = "y0__wgBEP30r60IGNuWAyD44pyiGocoTTk6mnKDZSolte1FJuNxOAif"
+TOKEN = "xxx"
 URL_Ya_disk = "https://cloud-api.yandex.net/v1/disk/resources"
 path = "disk:/" + "AIE-9"
 
