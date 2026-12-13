@@ -1,5 +1,4 @@
 import requests  # Для HTTP-запросов
-#import time      # Для функции sleep
 from datetime import datetime, date, timezone
 from pprint import pprint
 import filetype
